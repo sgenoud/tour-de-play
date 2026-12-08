@@ -162,6 +162,14 @@ const mapSearch = encodeURIComponent(`${club.venue}, ${club.street}, ${town}`);
   .die i:nth-child(4) { bottom: 19%; left: 19%; }
   .die i:nth-child(5) { top: 50%; left: 50%; transform: translate(-50%, -50%); }
 
+  @media (max-width: 46rem) {
+    .dice {
+      right: -1.4rem;
+      transform: scale(0.7);
+      transform-origin: bottom right;
+    }
+  }
+
   @media (max-width: 22rem) {
     .event { padding-inline: 1.25rem; }
   }
