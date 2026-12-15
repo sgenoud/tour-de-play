@@ -101,4 +101,10 @@ const monthName = new Intl.DateTimeFormat('fr-CH', { month: 'long', timeZone: 'U
     gap: 0.65rem;
   }
 
+  @media (max-width: 46rem) {
+    .schedule-months {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(8rem, 100%), 1fr));
+    }
+  }
 </style>
